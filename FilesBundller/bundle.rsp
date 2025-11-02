@@ -1,0 +1,1 @@
+--language cs --output "AllStudents" --note --sort name --remove-empty-lines --author "shooshkit"
